@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+    themes: retro, sunset;
+}
+
+[data-theme="retro"] {
+    color-scheme: light;
+}
+
+[data-theme="sunset"] {
+    color-scheme: dark;
+}
+
+@layer base {
+    :root {
+        --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+        --heading: var(--sans);
+        --mono: ui-monospace, Consolas, monospace;
+
+        font-family: var(--sans);
+        line-height: 1.5;
+        font-weight: 400;
+    }
+
+    body {
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        background-color: var(--bg);
+        color: var(--text);
+    }
+
+    #root {
+        width: 1126px;
+        max-width: 100%;
+        margin: 0 auto;
+        border-inline: 1px solid var(--border);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        box-sizing: border-box;
+    }
+}
